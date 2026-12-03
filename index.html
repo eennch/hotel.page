@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>礁溪寒沐酒店・望岳閣尊榮全攻略 (2026/12/5 - 12/7)</title>
-
-  <!-- 📱 PWA & 原生 Mobile Web App 規格標籤 -->
+  <!-- PWA & 原生 Mobile Web App 規格標籤 -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="礁溪寒沐望岳閣">
@@ -13,10 +12,9 @@
   <meta name="theme-color" content="#382e25">
   <meta name="application-name" content="礁溪寒沐望岳閣">
   
-  <!-- ♨️ 手機桌面專屬 Web App 質感圖示 -->
+  <!-- 手機桌面專屬 Web App 質感圖示 -->
   <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23382e25'/><text x='50%' y='68%' font-size='52' text-anchor='middle'>♨️</text></svg>">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23382e25'/><text x='50%' y='68%' font-size='52' text-anchor='middle'>♨️</text></svg>">
-
   <style>
     :root {
       --primary: #4a3e35;
@@ -27,21 +25,14 @@
       --bg: #f8f7f4;
       --card-bg: #ffffff;
       --border: #e3ded5;
-
-      /* 🟢 房客免費標籤 */
       --free-bg: #2e7d32;
       --free-text: #ffffff;
-
-      /* 🔴 自費與警告標籤 */
       --charge-bg: #d32f2f;
       --charge-text: #ffffff;
-
-      /* 🖍️ 螢光筆高亮樣式 (日間模式) */
       --hl-bg: linear-gradient(120deg, rgba(255, 230, 130, 0.6) 0%, rgba(255, 214, 79, 0.8) 100%);
       --hl-text: #2a1f0a;
     }
-
-    /* 🌙 高對比 / 夜間模式 */
+    /* 夜間模式 */
     body.dark-mode {
       --primary: #e0cfb8;
       --primary-light: #2c251f;
@@ -53,13 +44,10 @@
       --border: #423830;
       --free-bg: #388e3c;
       --charge-bg: #e53935;
-
-      /* 🖍️ 螢光筆高亮樣式 (夜間模式：流金暖色) */
       --hl-bg: linear-gradient(120deg, rgba(212, 175, 55, 0.4) 0%, rgba(255, 215, 0, 0.5) 100%);
       --hl-text: #fff6d6;
     }
-
-    /* 🔍 長輩大字體模式 */
+    /* 長輩大字體模式 */
     body.large-font {
       font-size: 1.15rem;
     }
@@ -72,8 +60,7 @@
     body.large-font .card-title {
       font-size: 1.2rem !important;
     }
-
-    /* 📱 iPhone 專屬 Anti-annoyance & 觸控優化 */
+    /* iPhone 觸控優化 */
     html, body {
       touch-action: manipulation;
       overscroll-behavior-y: none;
@@ -83,17 +70,15 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Microsoft JhengHei", Roboto, sans-serif;
-      /* ⚡ 消除 iOS 灰色點擊閃爍 */
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Microsoft JhengHei", sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
-    button, .tab-nav, .bottom-tab-bar, .filter-pill, .sort-btn, .map-btn-action, .copy-btn, .tel-call-btn {
+    button, .tab-nav, .bottom-tab-bar, .filter-pill, .sort-btn, .map-btn-action, .copy-btn {
       -webkit-touch-callout: none;
       -webkit-user-select: none;
       user-select: none;
       touch-action: manipulation;
     }
-
     body {
       background-color: var(--bg);
       color: var(--dark);
@@ -132,8 +117,7 @@
       font-weight: bold;
       white-space: nowrap;
     }
-
-    /* 🖍️ 視覺掃描螢光筆類別 */
+    /* 視覺掃描螢光筆類別 */
     .hl {
       background: var(--hl-bg);
       color: var(--hl-text);
@@ -237,7 +221,6 @@
       font-size: 0.95rem;
       border-left: 1px solid var(--border);
     }
-
     /* 分頁區塊 */
     .container {
       padding: 16px;
@@ -255,7 +238,6 @@
       from { opacity: 0; }
       to { opacity: 1; }
     }
-
     /* 卡片設計 */
     .card {
       background: var(--card-bg);
@@ -305,7 +287,6 @@
     li {
       margin-bottom: 8px;
     }
-
     /* 標籤與按鈕 */
     .tag-free {
       display: inline-block;
@@ -348,30 +329,6 @@
       background: var(--accent);
       color: #fff;
     }
-
-    /* 📞 iPhone 原生直撥含分機按鈕 */
-    .tel-call-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(135deg, #2e7d32, #1b5e20);
-      color: #ffffff !important;
-      text-decoration: none;
-      font-size: 0.86rem;
-      font-weight: bold;
-      padding: 11px 14px;
-      border-radius: 8px;
-      margin: 8px 0;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-      transition: opacity 0.2s, transform 0.2s;
-      width: 100%;
-      text-align: center;
-    }
-    .tel-call-btn:active {
-      opacity: 0.85;
-      transform: scale(0.98);
-    }
-
     /* 🟢/🔴 設施即時營運狀態標籤 */
     .live-status {
       display: inline-block;
@@ -392,7 +349,6 @@
       color: #c62828;
       border: 1px solid #ffcdd2;
     }
-
     /* 清單排版 */
     .item-list {
       margin-top: 8px;
@@ -431,8 +387,7 @@
       margin-top: 4px;
       line-height: 1.48;
     }
-
-    /* 🎛️ 周邊控制台（類別篩選 ＆ 排序 ＆ iOS 毛玻璃搜尋列） */
+    /* 🎛️ 周邊控制台 */
     .filter-panel {
       background: var(--card-bg);
       border: 2px solid var(--accent);
@@ -550,7 +505,6 @@
       margin-top: 4px;
       text-align: right;
     }
-
     /* 🗺️ 周邊名店精緻卡片排版 */
     .local-card {
       background: var(--primary-light);
@@ -574,6 +528,13 @@
       color: var(--primary);
       display: flex;
       align-items: center;
+    }
+    .local-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .local-title a:hover {
+      text-decoration: underline;
     }
     .local-badge-wrap {
       display: flex;
@@ -635,7 +596,6 @@
       color: var(--primary);
       border: 1px solid var(--accent);
     }
-
     /* 提示外框 */
     .ticket-box {
       background: #fff9e6;
@@ -669,7 +629,6 @@
     body.dark-mode .alert-box {
       background: #331515;
     }
-
     .pillow-item {
       border: 1px solid var(--border);
       border-radius: 6px;
@@ -687,8 +646,7 @@
       flex-wrap: wrap;
       gap: 6px;
     }
-
-    /* 🔝 置頂按鈕智慧淡入淡出（Smart Floating Button） */
+    /* 置頂按鈕智慧淡入淡出 */
     .back-to-top {
       position: fixed;
       right: 16px;
@@ -708,19 +666,16 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.2);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
-      /* 智慧浮現初始狀態 */
       opacity: 0;
       pointer-events: none;
       transform: translateY(10px);
       transition: opacity 0.25s ease, transform 0.25s ease;
     }
-    /* 智慧浮現顯示狀態 */
     .back-to-top.show {
       opacity: 1;
       pointer-events: auto;
       transform: translateY(0);
     }
-
     /* 🛡️ iPhone 專屬加寬安全留白底部導覽列 */
     .bottom-tab-bar {
       position: fixed;
@@ -737,7 +692,6 @@
       box-shadow: 0 -2px 10px rgba(0,0,0,0.06);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      /* 避讓鍵盤動畫 */
       transition: transform 0.2s ease;
     }
     .bottom-tab-item {
@@ -763,8 +717,7 @@
     .bottom-tab-item.active {
       color: var(--accent);
     }
-
-    /* 🔍 搜尋「無結果」空狀態提示（Empty State Feedback） */
+    /* 🔍 搜尋「無結果」空狀態提示元件 */
     .empty-search-state {
       text-align: center;
       padding: 32px 16px;
@@ -775,7 +728,6 @@
   </style>
 </head>
 <body>
-
   <header>
     <h1>🏨 礁溪寒沐酒店・望岳閣尊榮全攻略</h1>
     <p>全細節無漏 ＋ 確切金額明細 ＋ iPhone 手勢優化版</p>
@@ -790,6 +742,7 @@
         <button class="tab-btn-dining" onclick="switchTab(event, 'tab-dining')">🍽️ 全館美食</button>
         <button class="tab-btn-facilities" onclick="switchTab(event, 'tab-facilities')">🏊 核心設施</button>
         <button class="tab-btn-diy" onclick="switchTab(event, 'tab-diy')">🎨 館內活動</button>
+        <button class="tab-btn-outdoor" onclick="switchTab(event, 'tab-outdoor')">🍀 館外探索</button>
         <button class="tab-btn-local" onclick="switchTab(event, 'tab-local')">🗺️ 礁溪周邊</button>
         <button class="tab-btn-tips" onclick="switchTab(event, 'tab-tips')">🚗 交通/防雷</button>
       </div>
@@ -801,7 +754,6 @@
   </div>
 
   <div class="container" id="mainContainer">
-
     <!-- TAB 1: 訂房硬體 -->
     <div id="tab-info" class="tab-content active">
       <div class="card">
@@ -837,7 +789,8 @@
             </div>
           </li>
           <li><strong>客房 65 吋電視 ＆ 電影頻道：</strong>內建寒舍高畫質隨選影音，<span class="hl">院線電影完全免費觀看</span>。</li>
-          <li><strong>Panasonic 女王級吹風機：</strong>客房頂規配備 Panasonic nanocare ULTIMATE，高滲透奈米水離子保濕，泡湯乾髮極快。</li>
+          <li><strong>Panasonic 女王級吹風機（2026 年期間限定）：</strong>房內配備最新頂規旗艦款 <strong>Panasonic nanocare ULTIMATE</strong>（高滲透奈米水離子吹風機）。風速強勁、控溫極佳，網友推爆「長髮泡湯後使用這台吹整，髮質一瞬間變得極度柔順保濕，乾髮速度極快」！<br>
+            <span class="note">※ 備忘提醒：官網專案文字將女王機保證標記於「望岳閣一大床（雙人房）」，兩大床（四人房）常態規格表標示為標準 1500W。辦理入住時可向 12 樓管家確認房內是否已放置女王機，以便優先協調調度。</span></li>
           <li><strong>房內獨立任天堂 Switch 主機：</strong><span class="tag-free">🎁 特殊禮遇：房內專屬配置</span> 配置專屬 Switch 主機與《健身環大冒險》，<span class="hl">房內即可對戰，免去電競室排隊</span>。</li>
           <li><strong>Fuji 專業美腿按摩機：</strong>房內貼心配置美腿機，舒緩全家人玩水或散步後的腿部肌肉疲勞。</li>
         </ul>
@@ -858,18 +811,24 @@
           <li><strong>日式浴衣與防滑拖鞋：</strong><span class="tag-free">🎁 拖鞋可免費帶走</span> 厚實「仿藺草防滑拖鞋」，<span class="hl">退房時拖鞋可直接打包帶走留念</span>。</li>
           <li><strong>房內多國通用插座：</strong>床頭與書桌均配有多國通用插座與獨立 USB 直接充電孔，<span class="hl">不需自備轉接頭</span>。</li>
         </ul>
+
         <div class="alert-box">
           <strong>⚠️ 環保備品自備提醒：</strong>配合減塑政策，<span class="hl">不主動提供牙刷、牙膏、刮鬍刀、梳子、浴帽</span>，請務必自行攜帶！
         </div>
 
-        <h3>4. 睡眠隱藏版客製化枕頭選單（致電客務中心即可免費送至房內）</h3>
+        <h3>4. 隱藏版客製化枕頭選單（致電客務中心即可免費送至房內，8款全列出）</h3>
         <p><strong>夜間開床服務 (Turn-down)：</strong>傍晚用餐期間，房務會入內將客廳沙發鋪設為第 5 人沙發睡床。<br>
         <strong>免費預約親子備品：</strong>可提前預訂嬰兒床、Combi 消毒鍋、嬰兒澡盆，以及高檔的 <span class="hl">施巴 Sebamed 親子沐浴組</span>。</p>
         
-        <div class="pillow-item"><div class="pillow-name"><span>🍃 天然茶香茶葉枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：壓力大、淺眠、喜愛草本自然茶香的旅客。</div></div>
-        <div class="pillow-item"><div class="pillow-name"><span>🦾 人體工學記憶枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：習慣仰睡、肩頸容易痠痛、需要高度支撐力的人。</div></div>
-        <div class="pillow-item"><div class="pillow-name"><span>🛡️ 天然乳膠防蟎枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：容易過敏、睡覺容易流汗怕悶熱的人.</div></div>
-        <div class="pillow-item"><div class="pillow-name"><span>☁️ 防過敏透氣纖維枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：喜愛蓬鬆包覆感且對羽絨過敏的人。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🍃 1. 天然茶香茶葉枕 (最推！)</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：壓力大、淺眠、喜愛草本自然茶香的旅客。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🦾 2. 人體工學記憶枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：習慣仰睡、肩頸容易痠痛、需要高度支撐力的人。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🛡️ 3. 天然乳膠防蟎枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：容易過敏、睡覺容易流汗怕悶熱的人。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>☁️ 4. 防過敏透氣纖維枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：喜愛蓬鬆包覆感且對羽絨過敏的人。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🌾 5. 舒壓竹炭枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：容易產生頭部靜電、重視枕頭吸濕去味、防霉除臭性能的旅客。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🪵 6. 靜音化纖大麥枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：喜愛日式蕎麥硬枕觸感，但皮膚容易因天然蕎麥過敏、不喜蟲蟎滋生的防敏型旅客。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🌿 7. 安神茶葉化纖雙面枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：想同時擁有茶香安神效果，又希望能自由調整枕頭正反兩面軟硬度的旅客。</div></div>
+        <div class="pillow-item"><div class="pillow-name"><span>🌸 8. 芳香蕎麥化纖雙面枕</span><span class="tag-free">🎁 房客免費更換</span></div><div class="item-desc">適合：喜愛帶有淡淡穀物清香，偏好傳統日式草本舒壓支撐與彈性睡感的長輩。</div></div>
+        <p><span class="note">※ 官網比對更新：現場服務中心配有專門的樣品展示箱，以上 8 款材質與硬度皆有現場樣品可親手觸摸比對，最為貼心！</span></p>
       </div>
     </div>
 
@@ -901,7 +860,8 @@
           <div class="item-header"><span>17:00 - 20:00 ｜ Happy Hour 澎湃美酒鹹點大爆發</span><span class="tag-free">房客免費</span></div>
           <div class="item-desc">
             ★ 主食級必拿：<span class="hl">★「酪梨蝦仁可頌」</span>（大隻鮮蝦與酪梨綠醬，一盤難求！）、伊比利火腿起司冷肉盤、蘭陽櫻桃鴨賞、法式馬卡龍、香草蘋果派。<br>
-            ★ 限定品酩禮遇：指定尊榮房型憑卡可免費兌換品飲一杯市售高檔蘇格蘭 <span class="hl">「WILDMOOR 遠慕 21 年威士忌」</span>。
+            ★ 限定品酩禮遇：指定尊榮房型憑卡可免費兌換品飲一杯市售高檔蘇格蘭 <span class="hl">「WILDMOOR 遠慕 21 年威士忌」</span>。<br>
+            <span class="note">※ 備忘提醒：該活動屬於品牌合作快閃，遠慕檔期僅到年中，飯店每季會更換合作名酒（依現場當季合作之限定品牌為準），但均保留免費兌換一杯的尊榮權益。</span>
           </div>
         </div>
         <div class="item-row">
@@ -925,7 +885,7 @@
         </div>
         <div class="item-row">
           <div class="item-header"><span>微醺花祭（MU 獨家浪漫花系酒 6 款）</span><span class="tag-free">房客免費</span></div>
-          <div class="item-desc">扶桑花氣泡酒（7%）、普羅旺斯薰衣草淡酒（8.5%）、花自慢純米清酒、櫻化紀州梅酒、義大利玫瑰佛手柑利口酒、接骨木花香甜酒。</div>
+          <div class="item-desc">扶桑花氣泡酒（7%）、普羅旺斯薰衣草淡酒（8.5%）、花自慢純米清酒、櫻花紀州梅酒、義大利玫瑰佛手柑利口酒、接骨木花香甜酒。</div>
         </div>
         <div class="item-row">
           <div class="item-header"><span>智能觸控調酒（調酒機現點現做 12 款）</span><span class="tag-free">房客免費</span></div>
@@ -942,25 +902,19 @@
       <div class="info-box">
         <strong>🏢 餐廳位置提醒：</strong>全館餐飲設施皆位於馬路對面的 <strong>【酒店棟（本館）】</strong>，過街步行僅需 1 分鐘。
       </div>
-
       <div class="card">
         <div class="card-title">
           🍽️ 1. MU TABLE 自助百匯餐廳 (酒店棟2F)
           <span class="live-status" id="status-mutable"></span>
         </div>
-        <p>擁有 350 坪寬敞空間，提供極受好評的早餐與晚餐饗宴！</p>
-        
-        <!-- 📞 iPhone 一鍵直撥餐廳 -->
-        <a href="tel:039058000,5716" class="tel-call-btn" onclick="triggerHaptic('strong')">
-          📞 點擊一鍵直撥 MU TABLE 訂位（接通自動代撥分機 5716）
-        </a>
 
         <h3>🍳 自助早餐 (07:00 - 11:00) ｜ 超狂改裝「朝食七選」</h3>
         <p><span class="tag-free">專案已含・房客免費</span> <strong>★ 免排隊吃遍宜蘭排隊名店（2026年最新定價每位 NT$980，住房專案全包，價值感破表！）：</strong></p>
-        
+        <p><span class="note">※ 官網最新系統公告：早餐已自2026年底起正式延長 30 分鐘（舊版手冊10:30結束，新版調整為 11:00 截止）。</span></p>
+
         <div class="alert-box" style="margin: 8px 0;">
           <strong>⚠️ 12/6 (週日) 早餐避開排隊尖峰指南：</strong><br>
-          週日早晨為全館退房與住房人流最高峰，<span class="hl">「08:30 - 09:40」為門口排隊最長時段</span>！<br>
+          • 週日早晨為全館退房與住房人流最高峰，<span class="hl">「08:30 - 09:40」為門口排隊最長時段</span>！<br>
           • <strong>極力推薦最佳時段</strong>：<span class="hl">08:00 前進場</span>（完全免排隊，勝手丼鮭魚卵與甜蝦最新鮮、餐檯最齊全）。<br>
           • <strong>次佳時段</strong>：<span class="hl">09:45 後進場</span>（大批退房客人已離場，可悠閒慢慢享用至 11:00）。
         </div>
@@ -974,7 +928,7 @@
           <li>【礁溪老街扁食餛飩湯】（皮薄餡滿，高湯清甜）</li>
           <li><span class="hl">【勝手丼飯（海鮮丼無限制）】</span>（👑 <strong>網友傳授最狂「寒沐痛風吃法」</strong>：餐檯備有大缸鮭魚卵與甜蝦，大家都是<span class="hl">「白飯只裝兩口，剩下全部鋪滿甜蝦與 4 大匙鮭魚卵」</span>自製奢華海鮮丼，爽度破表！）</li>
         </ol>
-        <p>★ 早餐加碼：現切低溫爐烤牛排、維吉尼亞火腿、<span class="hl">現沖溫體牛肉湯</span>、熟成和牛咖哩飯、現做歐姆蛋。</p>
+        <p>★ 早餐加碼：現切低溫爐烤牛肉、維吉尼亞火腿、<span class="hl">現沖溫體牛肉湯</span>、熟成和牛咖哩飯、現做歐姆蛋。</p>
 
         <h3>🦞 自助晚餐 (18:00 - 21:00)</h3>
         <div class="item-list">
@@ -993,7 +947,7 @@
 
         <div class="alert-box" style="margin-top: 8px;">
           <strong>⚠️ 12月週末晚餐極度熱門・防雷警告：</strong><br>
-          12 月適逢大旺季加上冬季松葉蟹與海膽暢吃。<span class="hl">強烈建議最晚於出發前 3 天致電餐廳</span>（03-905-8000）預定好 <span class="hl">「第一梯次 (17:30 - 19:20)」</span> 或 <span class="hl">「第二梯次 (19:40 - 21:30)」</span>分流（預留20分鐘全場清消），切勿當天進房才訂，避免現場排隊挨餓！
+          12 月適逢大旺季加上冬季松葉蟹與海膽暢吃。<span class="hl">強烈建議最晚於出發前 3 天致電餐廳詢問預訂</span>，切勿當天進房才訂，避免現場排隊挨餓！
         </div>
 
         <p style="margin-top: 10px;"><strong>★ 網友晚餐必攻冬季狂熱：</strong></p>
@@ -1020,7 +974,6 @@
     <div id="tab-facilities" class="tab-content">
       <div class="card">
         <div class="card-title">🏊 全館核心休閒設施</div>
-
         <div class="building-title">🏢 【行館棟設施】（您入住的這棟・搭電梯下樓直達）</div>
         <div class="item-row">
           <div class="item-header">
@@ -1033,8 +986,9 @@
             純日式半露天碳酸氫鈉泉。周圍造景優美、池中造霧盆景宛如日本箱根！男湯女湯晨昏交換（推薦早晚各泡一次）。<br>
             • 全裸入池禁穿泳衣泳帽。禁帶手機相機。<br>
             • <span class="hl">男湯、女湯各有限額 20 人上限規章</span>。長髮者<span class="hl">必須用髮圈將長髮盤起</span>（無須配戴泳帽）。<br>
-            • 兒童身高未滿 95cm 嚴禁入場；95-140cm 需同性別家長陪同。<br>
-            • <strong>週二上午休館（本次六到一入住完全不受影響）</strong>。<br>
+            • <strong>未滿 95cm 禁止入場；95～140cm 需由同性別家長陪同入場；140cm 以上可獨立入場。</strong><br>
+            <span class="note">※ 官網比對更新：並非完全禁止 140cm 以下兒童入內，而是放寬至 95~140cm 在同性別成人陪同下即可使用，對親子家庭更為親切。</span><br>
+            • 週二上午休館（本次六到一入住完全不受影響）。<br>
             • <strong style="color:var(--accent);">❄️ 12月冬季防寒神招：</strong>更衣室到露天池有 3-5 公尺石板路風大極冷。<span class="hl">強烈推薦：先在室內烤箱預熱 3 分鐘，或在更衣室用大浴巾包緊走至池邊再解開！</span> 池邊備有熱薑茶，泡湯前後喝一杯極暖身！
           </div>
         </div>
@@ -1051,31 +1005,26 @@
           • <strong>⚠️ 泳衣防踩雷：</strong><span class="hl">嚴禁穿著有任何金屬拉鍊、鈕扣或牛仔材質之泳裝下水</span>。<br>
           • <strong>水質清潔暫停時段</strong>：12:00-12:30、18:00-18:30 泳池與 SPA 池會進行清場，請主動避開。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>兒童戲水池 ＆ 彩虹滑水道</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 6F ｜ 07:00-22:00</div>
           <div class="item-desc">水深 45cm 溫水池，設有鯨魚噴水裝置與戶外彩虹滑水道（限 10 歲以下、身高 116-149cm 使用）。嬰幼兒需穿防水尿布。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>綜合溫泉 SPA 水療池 (冷熱多溫度)</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 6F ｜ 07:00-22:00</div>
           <div class="item-desc">規劃 36℃ 至 42℃ 多功能高壓 SPA 水柱按摩池，舒壓度完美。需著泳裝與泳帽。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>【親子最愛】樂未央室內遊戲區 (草皮迷宮)</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 1F ｜ 07:00-22:00</div>
-          <div class="item-desc">136 坪綠色草皮、手工編織網迷宮、滑梯、木頭火車玩具與童書。<strong>大人小孩入場皆需脫鞋著襪（大人襪子別忘囉！若忘記帶，櫃檯有專門販售）</strong></div>
+          <div class="item-desc">136 坪室內大草皮、全台首座手工編織網迷宮、地景山洞滑梯、木製積木與繪本。不限年齡。<strong>大人小孩入場皆需脫鞋著襪（大人襪子別忘囉！若忘記帶，櫃檯有專門販售）</strong></div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>電競遊樂室 (PS4/PS5 & Switch)</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 1F ｜ 09:00-22:00</div>
-          <div class="item-desc">配備方向盤賽車模擬桶椅與 4 台任天堂 Switch 主機。每次限時 15 分鐘（無人排隊可續玩）。</div>
+          <div class="item-desc">配備方向盤賽車模擬器座艙與多台 Switch 主機。限制 6 歲以上兒童及成人使用。每次限時 15 分鐘（無人排隊可續玩）。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header">
             <span>小小賽車手電動車跑道</span>
@@ -1083,15 +1032,13 @@
             <span class="live-status" id="status-racer"></span>
           </div>
           <div class="item-sub">酒店棟 1F ｜ 08:30-10:30 ｜ 14:30-17:00</div>
-          <div class="item-desc">賓士、BMW 兒童電動車與迷你重機，家長可在旁以遙控器操作。限重 30kg 以下，每次 5 分鐘。</div>
+          <div class="item-desc">賓士、BMW 兒童電動車與迷你重機，家長可在旁以無線遙控器協助駕駛。限重 30kg 以下，每次 5 分鐘。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>樂未央戶外綜合運動場</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 1F 戶外 ｜ 07:00-22:00</div>
           <div class="item-desc">推桿高爾夫、棒球與籃球九宮格、射箭練習場與鞦韆。可向櫃檯免費借用器材。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>專業健身房</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">酒店棟 6F ｜ 07:00-22:00</div>
@@ -1109,44 +1056,36 @@
           <div class="item-sub">地點：行館棟 1F 服務中心 Concierge ｜ 每日開放</div>
           <div class="item-desc">服務中心備有<span class="hl">自行車與電動輔助自行車供房客免費登記借用</span>！傍晚吹著宜蘭微涼山風，騎車去湯圍溝溫泉公園散步、或去奕順軒買伴手禮只需 3 分鐘車程，極為方便愜意！</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>🎄 12月冬季限定：酒店大廳聖誕點燈拍照區</span><span class="tag-free">房客免費拍照</span></div>
           <div class="item-sub">地點：酒店棟（本館）1F 大廳 ｜ 全日點燈</div>
           <div class="item-desc">12 月聖誕節前夕，本館大廳會打造極度夢幻的 <span class="hl">「巨型璀璨聖誕樹與薑餅屋點燈打卡區」</span>，音樂充滿節慶感，記得帶家人過馬路到本館大廳拍全家福留念！</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>館內季節手作 DIY ＆ 迎賓小點</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">地點：酒店棟 1F 大廳 / 樂未央 ｜ 14:00 - 16:30</div>
           <div class="item-desc">提供 12 月聖誕節慶親子手作 DIY。★ 💡 預約大推：<span class="hl">13:00 辦理入住時先在 12 樓向管家或樂未央預約登記名額</span>，以免客滿！</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>草原 FUN 電影</span><span class="tag-free">房客免費</span></div>
           <div class="item-sub">地點：酒店棟 1F 樂未央大草皮 ｜ 晚間放映</div>
           <div class="item-desc">大草皮上放映熱門親子動畫電影，泡完晚湯後可以帶全家人來草皮吹涼風放鬆觀看。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>MUMU沐選：世界冠軍磨豆機 DIY 手沖咖啡體驗</span><span class="tag-charge">需自費：NT$ 220 / 次</span></div>
           <div class="item-sub">地點：酒店棟 1F 沐選 ｜ 10:30 - 19:00</div>
           <div class="item-desc">體驗使用咖啡界的世界冠軍磨豆機，親手沖煮出一杯香氣濃郁的客製化手沖溫暖咖啡。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>室內 3D 高爾夫球揮桿模擬器</span><span class="tag-charge">需自費：30分$400 ｜ 1小時$680</span></div>
           <div class="item-sub">地點：酒店棟 1F (MU BAR 旁) ｜ 07:00 - 22:00</div>
-          <div class="item-desc">
-            百萬級擬真室內 3D 高爾夫球模擬，冬天也能在室內切磋。<span class="hl">確切收費：30分鐘 NT$ 400 ｜ 1小時 NT$ 680</span>（免費提供公用球桿）。</div>
+          <div class="item-desc">百萬級擬真室內 3D 高爾夫球模擬，冬天也能在室內切磋。<span class="hl">確切收費：30分鐘 NT$ 400 ｜ 1小時 NT$ 680</span>（免費提供公用球桿）。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>VALMONT SPA 瑞士頂級芳療</span><span class="tag-charge">需自費：80分鐘約 NT$ 4,800+10% 起</span></div>
           <div class="item-sub">地點：酒店棟 6F 會館旁 ｜ 13:00 - 22:00 (最後收客 20:30)</div>
           <div class="item-desc">引進瑞士著名的頂級皇室護膚品牌 VALMONT，提供深層背部/經絡放鬆與臉部保養課程（限 16 歲以上）。</div>
         </div>
-
         <div class="item-row">
           <div class="item-header"><span>24 小時自助洗衣房</span><span class="tag-charge">需自費：洗衣$50 ｜ 烘衣$50</span></div>
           <div class="item-sub">地點：酒店棟 5F ｜ 24 小時開放</div>
@@ -1155,14 +1094,255 @@
       </div>
     </div>
 
-    <!-- TAB 6: 礁溪周邊 (類別精確修正 ＆ iOS 搜尋列版) -->
+    <!-- TAB 6: 館外探索 (新加入分頁) -->
+    <div id="tab-outdoor" class="tab-content">
+      <div class="card">
+        <div class="card-title">🍀 礁溪親子與長輩宜蘭慢活景點（10歲放電、72歲免耗體力）</div>
+        
+        <div class="ticket-box">
+          <strong>💡 快速抉擇小技巧（雨天、酷暑、放電指南）：</strong><br>
+          • <strong>🌧️ 如果天氣非常熱或下雨：</strong> 建議直接去 <span class="hl">金車生技水產研發中心 (2)</span> ➔ <span class="hl">潭酵天地 (7)</span> ➔ <span class="hl">亞典蛋糕 (9)</span>，都在附近，全部是全冷氣室內觀光工廠。<br>
+          • <strong>🧒 如果孩子想消耗體力：</strong> 推薦去 <span class="hl">宜蘭忍者村 (6)</span> 修練，或去 <span class="hl">星寶鄉間小路 (1)</span> 餵梅花鹿、找小驢子。<br>
+          • <strong>👣 如果不想搭車搭太久：</strong> 就在飯店大門口走路約 5 分鐘的 <span class="hl">礁溪湯圍溝重口味溫泉魚 (11)</span> 泡腳、體驗 12 種不同大小魚種咬腳皮，最省時輕鬆！
+        </div>
+
+        <div class="building-title">🐾 第一類：萌寵與生態互動（10歲超興奮、72歲平緩好拍）</div>
+        
+        <!-- 1. 星寶鄉間小路體驗農場 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🦌 1. 星寶鄉間小路體驗農場</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 11 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：平價自費（門票含動物飼料與專屬精緻點心）</div>
+          <p class="local-desc">
+            ★ <span class="hl">文青風極致乾淨的綠色農場！</span>10 歲孩子可以親自餵食梅花鹿、以及全台超罕見、溫馴毛茸茸的<b>「迷你驢」</b>；72 歲長輩可以舒舒服服待在美美的白色玻璃屋咖啡廳裡喝茶，透過落地窗看孩子餵動物，完全不髒亂、無任何異味。<br>
+            ★ 營業時間：10:00 - 18:00
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('星寶 鄉間小路體驗農場 宜蘭縣三星鄉東興路7-5號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣三星鄉東興路7-5號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 2. 金車生技水產養殖研發中心 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🦈 2. 金車生技水產養殖研發中心</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 8 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：僅收低額清潔費（可全額折抵館內消費）</div>
+          <p class="local-desc">
+            ★ <span class="hl">全室內冷氣開放！夏天遮陽、雨天防雨首選。</span>最吸睛的是透明強化玻璃高空觀魚台，10 歲孩子 dapat 體驗自費<b>「在高空中餵食大鯊魚和魟魚」</b>，非常刺激放電；72 歲長輩則可以在平坦無階梯的室內，愜意觀賞各種繽紛的熱帶魚、水母與海馬，並在座位區享用新鮮即食的現煮金車白蝦。<br>
+            ★ 營業時間：08:00 - 17:00
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('金車生技水產養殖研發中心 宜蘭縣礁溪鄉淇武蘭路162-13號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉淇武蘭路162-13號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 3. 甲鳥園 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🦆 3. 甲鳥園（清水模現代鴨舍）</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 11 分</span>
+              <span class="local-time-badge">建議停留：1 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：100 元（可全額折抵消費，非常超值！）</div>
+          <p class="local-desc">
+            ★ 新式智慧無臭味的清水模現代鴨舍，全區平地無障礙、極度好走。10 歲孩子可以<span class="hl">手捧剛出生幾天、黃色毛茸茸的小鴨寶寶拍照</span>，體驗自費餵鴨；長輩可以坐在通風舒適的室內，品嚐香噴噴的特製鴨蛋蛋糕、爆漿鴨蛋饅頭與香滷蛋。<br>
+            ★ 營業時間：09:00 - 18:00
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('甲鳥園 宜蘭縣礁溪鄉開蘭路209號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉開蘭路209號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 4. 回巢 Homing -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🐹 4. 回巢 Homing</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 11 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：平價自費（含動物飼料）</div>
+          <p class="local-desc">
+            ★ 荒野沙漠牛仔風農場，全區均規劃為非常平整的水泥走道，長輩散步不踩泥。孩子可以極近距離接觸、觸摸<b>「療癒水豚、狐獴、羊駝與溫馴的杜泊綿羊」</b>。園區造景好拍，長輩沿路都能踩在平地輕鬆幫孫子拍出牛仔帥照！<br>
+            ★ 營業時間：09:00 - 17:00 (週三公休)
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('回巢 Homing 宜蘭縣礁溪鄉大塭路18-17號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉大塭路18-17號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 5. 牛頭司親子體驗農場 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🐂 5. 牛頭司親子體驗農場</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 15 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：平價自費（含古早味點心與牛牛體驗）</div>
+          <p class="local-desc">
+            ★ <span class="hl">全台唯一以「台灣耕牛文化」為主題的溫暖農場</span>。10 歲孩子可以拿起大牛刷親手幫大水牛梳毛、餵草，甚至體驗古法耕犁犁田；72 歲長輩看到溫馴水牛與傳統農具能勾起滿滿的童年回憶，園區平整溫馨。<br>
+            ★ 營業時間：09:00 - 17:00 (週三公休)
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('牛頭司體驗農場 宜蘭縣壯圍鄉大福路二段150巷21號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣壯圍鄉大福路二段150巷21號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <div class="building-title">🎨 第二類：室內奇幻與動手體驗（雨天救星、冷氣吹飽、好拍照）</div>
+
+        <!-- 6. 宜蘭忍者村 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🗡️ 6. 宜蘭忍者村 (Ninja Totolo)</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 11 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：平價自費（約 200 多元，有忍者認證卡）</div>
+          <p class="local-desc">
+            ★ <span class="hl">全台唯一的忍者修練武館！</span>全室內不怕颳風下雨。10 歲孩子可以拿著木刀，大玩飛鏢、走壁、苦無、手裏劍與迴旋斬等忍者關卡，超級好玩又放電；關卡動線簡單，長輩可以全程輕鬆漫步在旁邊跟著錄影拍照，趣味性十足。<br>
+            ★ 營業時間：09:00 - 17:00 (週三公休)
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('宜蘭忍者村 宜蘭縣礁溪鄉匏杓崙路95-6號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉匏杓崙路95-6號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 7. 潭酵天地觀光工廠 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🛝 7. 潭酵天地觀光工廠</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 12 分</span>
+              <span class="local-time-badge">建議停留：1 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：<span class="tag-free">🆓 完全免門票</span></div>
+          <p class="local-desc">
+            ★ 挑高三層樓、冷氣極涼的室內寬敞無障礙空間。裡面有超受歡迎的二層樓與三層樓高的旋轉金屬溜滑梯（玩一次僅需銅板價或憑發票），10 歲孩子一定會重複玩好幾次；長輩可在旁邊大量的長椅上休息、試喝養生水果醋。<br>
+            ★ 營業時間：08:30 - 17:30
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('潭酵天地觀光工廠 宜蘭縣礁溪鄉漳福路25號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉漳福路25號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 8. 橘之鄉蜜蜜樂園 -->
+        <div class="local-card" data-cat="spot,dessert">
+          <div class="local-card-header">
+            <span class="local-title">🍯 8. 橘之鄉蜜餞形象館 ＆ DIY樂園</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 12 分</span>
+              <span class="local-time-badge">建議停留：1 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：<span class="tag-free">🆓 完全免門票</span></div>
+          <p class="local-desc">
+            ★ 園區擁有北歐童話風格的「巨人桌椅」與網美玻璃屋！10 歲孩子可以現場體驗「自製金桔蜜餞 DIY」（銅板價），長輩則能在唯美的玻璃屋裡坐著休息，一邊喝著店家免費提供的熱金桔茶。<br>
+            ★ 營業時間：08:30 - 17:30
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('橘之鄉蜜餞形象館 宜蘭縣宜蘭市梅洲二路33號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣宜蘭市梅洲二路33號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 9. 亞典蛋糕密碼館 -->
+        <div class="local-card" data-cat="spot,dessert">
+          <div class="local-card-header">
+            <span class="local-title">🍰 9. 亞典蛋糕密碼館</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 12 分</span>
+              <span class="local-time-badge">建議停留：40 分鐘</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：<span class="tag-free">🆓 完全免門票 (就在橘之鄉隔壁，推薦順遊)</span></div>
+          <p class="local-desc">
+            ★ <span class="hl">最佛心的免費試吃密碼館！</span>可以透過大玻璃窗直接觀看年輪蛋糕與銅鑼燒的自動化高速產線，10 歲孩子最愛免費試吃各式蜂蜜蛋糕、半熟起司塔。最貼心的是，館內無限制、免費供應<b>「冰涼氣泡水」與「現磨熱咖啡」</b>，設有超多舒適桌椅讓長輩坐下享用下午茶。<br>
+            ★ 營業時間：09:30 - 18:00
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('亞典蛋糕密碼館 宜蘭縣宜蘭市梅洲二路122號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣宜蘭市梅洲二路122號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <div class="building-title">🌳 第三類：自然踏青與特色泡腳（0階梯、不耗體力、老少咸宜）</div>
+
+        <!-- 10. 龍潭湖風景區 -->
+        <div class="local-card" data-cat="spot">
+          <div class="local-card-header">
+            <span class="local-title">🏞️ 10. 龍潭湖風景區</span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 12 分</span>
+              <span class="local-time-badge">建議停留：1.5-2 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：<span class="tag-free">🆓 免費入園</span></div>
+          <p class="local-desc">
+            ★ 礁溪最大的天然湖泊！環湖步道全都是平坦、沒有任何階梯的無障礙路面，長輩散步完全無負擔。天氣好時，10 歲孩子可以在大草皮與「大碗公溜滑梯」盡情玩耍，走累了，旁邊就有白色貨櫃屋景觀咖啡廳能坐下來喝飲料。<br>
+            ★ 全天候開放
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('龍潭湖風景區 宜蘭縣礁溪鄉環湖路1號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉環湖路1號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+        <!-- 11. 礁溪湯圍溝重口味溫泉魚 -->
+        <div class="local-card" data-cat="spot,viral">
+          <div class="local-card-header">
+            <span class="local-title">🐟 11. <a href="https://www.google.com/search?kgmid=%2Fg%2F11b7q0hjxz" target="_blank" rel="noopener">礁溪湯圍溝重口味溫泉魚</a></span>
+            <div class="local-badge-wrap">
+              <span class="local-dist-badge">🚗 車程 2 分 / 👣 步行 5 分</span>
+              <span class="local-time-badge">建議停留：1-1.5 小時</span>
+            </div>
+          </div>
+          <div class="item-sub">門票：全票 80 元 / 兒童 60 元（附拋棄式擦腳毛巾，不限時間泡到飽！）</div>
+          <p class="local-desc">
+            ★ <span class="hl">礁溪最狂、最具代表性的溫泉魚咬腳皮專門店！</span>全場設有 <span class="hl">12 種不同大小、吸力與挑戰層級的溫泉魚池</span>。10 歲孩子能從超微小的小魚池一路挑戰到咬勁十足的「大魚區」，酥酥癢癢又刺激，保證大笑停不下來；長輩則可在平整的溫泉池畔舒適坐著泡腳放鬆，促進末梢血液循環，泡完還附乾淨毛巾擦拭，老少咸宜超舒暢！<br>
+            ★ 營業時間：09:00 - 23:00（夜間泡腳氣氛超讚）
+          </p>
+          <div class="map-btn-group">
+            <button class="map-btn-action google-btn" onclick="openGoogleMap('礁溪湯圍溝重口味溫泉魚 宜蘭縣礁溪鄉仁愛路23號')">🗺️ Google 地圖導航</button>
+            <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉仁愛路23號', this)">📋 複製地址</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 7: 礁溪周邊 -->
     <div id="tab-local" class="tab-content">
       <div class="card">
         <div class="card-title">🗺️ 礁溪寒沐周邊黃金美食與景點</div>
         
         <!-- 🎛️ 智慧篩選與排序面板 -->
         <div class="filter-panel">
-          <!-- 🔍 iOS 毛玻璃即時搜尋列 -->
+          <!-- 🔍 iOS 搜尋列 -->
           <div class="ios-search-wrapper">
             <span class="ios-search-icon">🔍</span>
             <input type="text" id="localSearchInput" class="ios-search-input" placeholder="快速搜尋美食、景點、路名 (例: 臭豆腐、鴨、拉麵)..." oninput="handleSearchInput()" autocomplete="off" autocorrect="off" spellcheck="false">
@@ -1180,7 +1360,6 @@
             <button class="filter-pill" onclick="setCategoryFilter('souvenir', this)">🎁 名產伴手禮</button>
             <button class="filter-pill" onclick="setCategoryFilter('spot', this)">🌳 漫步景點</button>
           </div>
-
           <div class="filter-section-title"><span>🔄 依需求排序：</span></div>
           <div class="sort-group">
             <button class="sort-btn active" id="sort-default" onclick="setSortMode('default', this)">🌟 精選推薦</button>
@@ -1195,7 +1374,6 @@
 
         <!-- 景點與美食卡片清單容器 -->
         <div id="localCardsContainer">
-
           <!-- 1. 玉里橋頭臭豆腐 -->
           <div class="local-card" data-cat="viral" data-dist="10" data-close="21.0" data-order="1">
             <div class="local-card-header">
@@ -1259,7 +1437,7 @@
           <!-- 4. 里海咖啡 -->
           <div class="local-card" data-cat="viral" data-dist="12" data-close="20.5" data-order="4">
             <div class="local-card-header">
-              <span class="local-title">🐟 里海咖啡（鮮魚定食天天板）</span>
+              <span class="local-title">🐟 里海咖啡（鮮魚定食定天板）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">🚗 車程 5 分</span>
                 <span class="local-time-badge">至 20:30</span>
@@ -1267,7 +1445,7 @@
             </div>
             <p class="local-desc">
               ★ <span class="hl">礁溪正餐封神之作！Google 4.6星破4000則好評。</span>每日漁港直送「現流鮮魚定食始祖」（烤紅喉、鹽烤海鱺、赤鯮）。日式木造庭院環境清雅，長輩絕對滿意。<br>
-              ★ 攻略：<strong style="color:var(--charge-bg);">沒預約絕對吃不到！</strong> 請務必提前線上預訂。<br>
+              ★ 攻略：<strong style="color:var(--charge-bg);">🚨 預約避雷：沒預約絕對吃不到！</strong> 請務必提前線上預訂。<br>
               ★ 營業時間：11:30-16:00, 17:30-20:30 (週三公休)
             </p>
             <div class="map-btn-group">
@@ -1355,7 +1533,7 @@
           <!-- 9. 魏姐包心粉圓 -->
           <div class="local-card" data-cat="dessert" data-dist="4" data-close="23.0" data-order="9">
             <div class="local-card-header">
-              <span class="local-title">🍧 魏姐包心粉圓（礁溪旗艦店）</span>
+              <span class="local-title">🍧 魏姐包心粉圓（礁溪店）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 4 分</span>
                 <span class="local-time-badge">至 23:00</span>
@@ -1363,7 +1541,7 @@
             </div>
             <p class="local-desc">
               ★ <span class="hl">全礁溪開最晚的名牌甜品（至 23:00）！</span>泡完溫泉最享受的暖胃聖品。<br>
-              ★ 必點：<b>包心芝奶豆花（熱/冰）</b>、<b>包心桂圓紫米粥（熱）</b>、包心燒仙草。外帶粉圓與豆花分開裝，帶回望岳閣依然滾燙彈牙！<br>
+              ★ 必點：<b>包心芝奶豆花（熱/冰）</b>、<b>包心桂圓紫米粥（熱）</b>、包心燒仙草。外帶粉圓與豆花分開裝，帶回望岳閣客廳依然滾燙彈牙！<br>
               ★ 營業時間：11:00 - 23:00
             </p>
             <div class="map-btn-group">
@@ -1413,22 +1591,22 @@
           </div>
 
           <!-- 12. 宜蘭滷之鄉 -->
-          <div class="local-card" data-cat="supper" data-dist="4" data-close="23.0" data-order="12">
+          <div class="local-card" data-cat="supper" data-dist="4" data-close="24.0" data-order="12">
             <div class="local-card-header">
-              <span class="local-title">🦆 宜蘭滷之鄉（冰釀鴨肉名店）</span>
+              <span class="local-title">🦆 宜蘭滷之鄉（礁溪店）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 4 分</span>
-                <span class="local-time-badge">至 23:00</span>
+                <span class="local-time-badge">至 00:00</span>
               </div>
             </div>
             <p class="local-desc">
               ★ <span class="hl">深夜下酒菜首選（即食冷盤，非乾貨伴手禮）！</span>中藥古法冰釀。<br>
               ★ 必買：<b>冰釀鴨翅、去骨鴨腿、鴨舌、脆腸</b>。整櫃低溫冷藏開袋即食、不需加熱，骨肉鮮香，買回望岳閣客廳配 Mini Bar 啤酒極其對味！<br>
-              ★ 營業時間：10:00 - 23:00
+              ★ 營業時間：10:00 - 00:00 (以寒沐官方對照為準)
             </p>
             <div class="map-btn-group">
-              <button class="map-btn-action google-btn" onclick="openGoogleMap('宜蘭滷之鄉 礁溪旗艦店 宜蘭縣礁溪鄉礁溪路五段69號')">🗺️ Google 地圖導航</button>
-              <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉礁溪路五段69號', this)">📋 複製地址</button>
+              <button class="map-btn-action google-btn" onclick="openGoogleMap('宜蘭滷之鄉 礁溪店 宜蘭礁溪鄉礁溪路五段69號')">🗺️ Google 地圖導航</button>
+              <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭礁溪鄉礁溪路五段69號', this)">📋 複製地址</button>
             </div>
           </div>
 
@@ -1455,7 +1633,7 @@
           <!-- 14. 阿和烤肉 -->
           <div class="local-card" data-cat="supper" data-dist="5" data-close="25.0" data-order="14">
             <div class="local-card-header">
-              <span class="local-title">🍢 阿和烤肉（炭烤＋鹽酥炸物雙拼）</span>
+              <span class="local-title">🍢 阿和烤肉（碳烤＋鹽酥炸物雙拼）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 5 分</span>
                 <span class="local-time-badge">至 01:00</span>
@@ -1463,7 +1641,7 @@
             </div>
             <p class="local-desc">
               ★ 與阿亮烤肉齊名的在地宵夜天王！主打「炭烤串燒與鹽酥炸物一攤搞定」。<br>
-              ★ 必點：烤甜不辣、碳烤三星蔥肉串、鹽酥雞、炸花枝酥。中藥胡椒鹽鹹甜誘人。<br>
+              ★ 必點：烤甜不辣、碳烤三星蔥肉串、鹽酥雞、炸花枝酥。中藥胡椒鹽鹹甜味美。<br>
               ★ 營業時間：19:00 - 凌晨 01:00
             </p>
             <div class="map-btn-group">
@@ -1492,17 +1670,17 @@
           </div>
 
           <!-- 16. 八寶冬粉 -->
-          <div class="local-card" data-cat="supper" data-dist="5" data-close="25.0" data-order="16">
+          <div class="local-card" data-cat="supper" data-dist="5" data-close="21.0" data-order="16">
             <div class="local-card-header">
               <span class="local-title">🍲 八寶冬粉（台灣百大名店）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 5 分</span>
-                <span class="local-time-badge">至 01:00</span>
+                <span class="local-time-badge">至 21:00</span>
               </div>
             </div>
             <p class="local-desc">
-              ★ 德陽宮旁，高湯清甜，內含肉羹、花枝、蝦仁等八種澎湃配料。營業到凌晨 01:00，泡完晚湯暖胃熱湯首選。<br>
-              ★ 營業時間：06:00 - 凌晨 01:00
+              ★ 德陽宮旁，高湯清甜，內含肉羹、花枝、蝦仁等八種澎湃配料。營業到 21:00，泡完溫暖晚湯的最佳暖胃首選。<br>
+              ★ 營業時間：06:00 - 21:00 (依寒沐官方對照為準)
             </p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('玉仁八寶冬粉 宜蘭縣礁溪鄉中山路二段131號')">🗺️ Google 地圖導航</button>
@@ -1570,7 +1748,7 @@
             <p class="local-desc">排骨酥蒸到軟糯骨肉分離，古早味紅蔥頭高湯，懷舊人氣老字號。<br>★ 營業時間：11:00 - 20:00</p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('礁溪排骨麵 宜蘭縣礁溪鄉中山路二段117號')">🗺️ Google 地圖導航</button>
-              <button class="map-btn-action copy-addr-btn" onclick="copyText('礁溪排骨麵 宜蘭縣礁溪鄉中山路二段117號', this)">📋 複製地址</button>
+              <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉中山路二段117號', this)">📋 複製地址</button>
             </div>
           </div>
 
@@ -1585,7 +1763,7 @@
             </div>
             <p class="local-desc">
               ★ <span class="hl">全礁溪開最晚的傳奇食堂（開到凌晨 05:00）！</span><br>
-              ★ 必吃：白灼骨邊肉、清蒸鱸魚、古早味紅燒爌肉飯、熱地瓜粥。半夜肚子餓想吃熱飯熱菜的唯一解！<br>
+              ★ 必吃：白灼骨邊肉、清蒸鱸魚、古早味紅燒爌肉飯、熱地瓜粥。半夜肚子餓想吃熱飯熱菜 the 唯一解！<br>
               ★ 營業時間：17:00 - 凌晨 05:00
             </p>
             <div class="map-btn-group">
@@ -1606,20 +1784,20 @@
             <p class="local-desc" style="margin-top:6px; margin-bottom:0;">出寒沐大門右轉，健康路與礁溪路交叉口即是 <strong>7-11（寒舍門市）</strong> 與 <strong>全家便利商店</strong>。</p>
           </div>
 
-          <!-- 23. 奕順軒 (純伴手禮 No.1) -->
-          <div class="local-card" data-cat="souvenir" data-dist="4" data-close="21.5" data-order="23">
+          <!-- 23. 奕順軒 -->
+          <div class="local-card" data-cat="souvenir" data-dist="4" data-close="22.0" data-order="23">
             <div class="local-card-header">
-              <span class="local-title">👑 奕順軒（礁溪旗艦店・伴手禮首選）</span>
+              <span class="local-title">👑 奕順軒（礁溪店・伴手禮首選）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 4 分</span>
-                <span class="local-time-badge">至 21:30</span>
+                <span class="local-time-badge">至 22:00</span>
               </div>
             </div>
             <p class="local-desc">
               ★ <span class="hl">宜蘭名產伴手禮唯一指名！</span>適合買回台北送禮與自用。<br>
               ★ 必買：香濃「神仙奶凍捲」、外酥內軟「三星蔥燒包」、拿破崙派、切達乳酪狀元餅。<br>
               <span class="hl">💡 避擠神指南：</span>假日現場水洩不通！強烈建議安排在 <span class="hl">「Day 1 (六) 19:30 用餐後」</span> 或 <span class="hl">「Day 3 (一) 退房後」</span> 順路購買免排隊。<br>
-              ★ 營業時間：10:00 - 21:30
+              ★ 營業時間：10:00 - 22:00 (依寒沐官方對照為準)
             </p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('奕順軒 礁溪店 宜蘭縣礁溪鄉礁溪路五段96號')">🗺️ Google 地圖導航</button>
@@ -1627,7 +1805,7 @@
             </div>
           </div>
 
-          <!-- 24. 義珍香烘焙坊 (純伴手禮 No.2) -->
+          <!-- 24. 義珍香烘焙坊 -->
           <div class="local-card" data-cat="souvenir" data-dist="8" data-close="21.0" data-order="24">
             <div class="local-card-header">
               <span class="local-title">🍞 義珍香烘焙坊（鮮奶吐司＆爆漿饅頭）</span>
@@ -1643,7 +1821,7 @@
             </p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('義珍香烘焙坊 礁溪店 宜蘭縣礁溪鄉礁溪路四段161號')">🗺️ Google 地圖導航</button>
-              <button class="map-btn-action copy-addr-btn" onclick="copyText('義珍香烘焙坊 礁溪店 宜蘭縣礁溪鄉礁溪路四段161號', this)">📋 複製地址</button>
+              <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉礁溪路四段161號', this)">📋 複製地址</button>
             </div>
           </div>
 
@@ -1653,10 +1831,10 @@
               <span class="local-title">♨️ 湯圍溝溫泉公園（12月限定溫泉燈花季）</span>
               <div class="local-badge-wrap">
                 <span class="local-dist-badge">👣 步行 3 分</span>
-                <span class="local-time-badge">夜燈至 22:30</span>
+                <span class="local-time-badge">定時開放</span>
               </div>
             </div>
-            <p class="local-desc">12 月夜間會點亮大規模奇幻流金的「礁溪溫泉燈花季」大型竹棚裝飾，過節氛圍拉滿。<br>★ 推薦：體驗公園內的「溫泉魚咬腳皮」（約 NT$60-80/位，附毛巾），看長輩腳底發癢笑哈哈極歡樂！<br>★ 全日開放（夜間燈花點燈至 22:30）</p>
+            <p class="local-desc">12 月夜間會點亮大規模奇幻流金的「礁溪溫泉燈花季」大型竹棚裝飾，過節氛圍拉滿。<br>★ 推薦：公園內設有檜木風呂，長輩腳底發汗超放鬆。<br>★ 開放時間：08:00 AM-12:30 PM, 01:00 PM-05:30 PM, 06:00 PM-12:00 AM (依寒沐官方對照為準)</p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('湯圍溝溫泉公園 宜蘭縣礁溪鄉德陽路99-11號')">🗺️ Google 地圖導航</button>
               <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉德陽路99-11號', this)">📋 複製地址</button>
@@ -1672,30 +1850,28 @@
                 <span class="local-time-badge">全日開放</span>
               </div>
             </div>
-            <p class="local-desc">備有寬敞木作的免費日式露天足湯與夜間燈飾裝飾，空間開闊，適合長輩白天或傍晚散步拍照泡腳。<br>★ 全日開放</p>
+            <p class="local-desc">備有木作免費日式露天足湯與夜間燈飾，空間開闊，適合長輩散步泡腳。<br>★ 全日開放</p>
             <div class="map-btn-group">
               <button class="map-btn-action google-btn" onclick="openGoogleMap('礁溪溫泉廣場 宜蘭縣礁溪鄉礁溪路五段與溫泉路口')">🗺️ Google 地圖導航</button>
               <button class="map-btn-action copy-addr-btn" onclick="copyText('宜蘭縣礁溪鄉礁溪路五段與溫泉路口', this)">📋 複製地址</button>
             </div>
           </div>
 
-          <!-- 🔍 搜尋「無結果」空狀態提示元件（Empty State Feedback） -->
+          <!-- 搜尋「無結果」空狀態提示元件 -->
           <div id="emptySearchNotice" class="empty-search-state">
             🔍 找不到相符的美食或景點，請嘗試輸入其他關鍵字！
           </div>
-
         </div><!-- end localCardsContainer -->
-
       </div>
     </div>
 
-    <!-- TAB 7: 交通與防雷 -->
+    <!-- TAB 8: 交通與防雷 -->
     <div id="tab-tips" class="tab-content">
       <div class="card" style="border: 1px solid #f2e3be; background-color: #fffaf0;">
         <div class="card-title" style="color: #b08d57; border-bottom: 2px solid #b08d57;">🎟️ 三天兩夜大眾運輸交通備忘錄</div>
         <div class="info-box" style="margin-top: 8px; background-color: #fcfbfa; border-left-color: #2e7d32;">
           <strong>🚌 12/5 (六) 台北發車去程時間：</strong><br>
-          • <strong>發車時間：</strong><span class="hl">12:45 PM 準時發車</span>（逾時不候）
+          • <strong>發車時間：</strong><span class="hl">12:45 PM 準時發車</span>（賽時不候）
           <button class="copy-btn" onclick="copyText('12:45 PM', this)">📋 複製時間</button><br>
           • <strong>乘車地點：</strong><span class="hl" style="cursor:pointer; text-decoration:underline;" onclick="openGoogleMap('台北車站東三門')">台北火車站東三門</span>（請提早 10 分鐘抵達集合）
           <button class="copy-btn" onclick="copyText('台北火車站東三門', this)">📋 複製地點</button><br>
@@ -1709,9 +1885,6 @@
           <button class="copy-btn" onclick="window.location.href='https://tip.railway.gov.tw/tra-tip-web/tip/box/single/liveTrain'">🔍 查詢火車即時誤點狀況</button><br>
           • <strong>車廂座位：</strong><span class="hl" style="color: var(--charge-bg);">9 車 1, 2, 3, 4, 6, 8 號</span>（共 6 席）
           <button class="copy-btn" onclick="copyText('9車 1, 2, 3, 4, 6, 8號', this)">📋 複製座位</button><br>
-          <span style="font-size: 0.8rem; color: var(--gray); display:block; margin-top:8px; line-height:1.5;">
-            <strong style="color:var(--charge-bg);">⚠️ 實戰防雷時間提醒：</strong>因行李寄放在行館，沖澡在酒店棟 6F。強烈推薦<span class="hl">提早於 14:15 - 14:30 結束玩水並開始沖澡</span>，14:45 回行館 1F 取行李，14:50 搭接駁車，14:55 從容抵達車站上車（新自強號 419 次 15:07 進站、15:09 準時發車）。
-          </span>
         </div>
       </div>
 
@@ -1722,48 +1895,38 @@
             直達專車 12歲以上 NT$ 300/趟、7-12歲 NT$ 150/趟、6歲以下免費。<br>
             • <span class="hl">最晚須於出發前一日 21:00 前完成官網線上預約</span>。</li>
           <li><strong>🚍 礁溪市區免費定點接駁車（來回礁溪火車站）：</strong>
-            往返礁溪火車站與轉運站。<span class="hl">最晚必須在入住前一天（12/4 五）致電飯店預約</span>。
-            
-            <!-- 📞 iPhone 一鍵直撥服務中心 -->
-            <a href="tel:039058000,5821" class="tel-call-btn" onclick="triggerHaptic('strong')">
-              📞 點擊一鍵直撥服務中心預約接駁（接通自動代撥分機 5821）
-            </a>
-            <button class="copy-btn" onclick="copyText('039058000,5821', this)">📋 複製電話及分機</button>
+            往返礁溪火車站與轉運站。<span class="hl">最晚必須在入住前一天（12/4 五）致電飯店服務中心預約</span>。
+            <button class="copy-btn" onclick="copyText('039058000,5821', this)">📋 複製服務中心電話 03-905-8000 (分機 5821)</button>
           </li>
         </ul>
       </div>
 
       <div class="card">
-        <div class="card-title">💡 行前必看 4 大避雷神攻略</div>
+        <div class="card-title">💡 行前必看 5 大避雷神攻略</div>
         <div class="info-box">
           <strong>1. 📅 跨平假日人潮「避擠神時段」：</strong><br>
           • <strong>週六、日（假日尖峰）</strong>：親子設施大排長龍。<span class="hl">強烈建議將 1F 樂未央、小小賽車手排在「中午 12:30 抵達～15:00 進房前」</span>（舊旅客已退、新客未進，全館最空）！<br>
           • <strong>週一（平日退房日特權）</strong>：退房後一路玩到 15:00。<span class="hl">此時 6F 溫水泳池與 SPA 水療池幾乎完全沒人</span>，包場悠閒游泳拍照！
         </div>
-
         <div class="info-box">
           <strong>2. 🧳 退房日跨棟行李動線最佳化（大眾運輸專屬）：</strong><br>
           退房當日 (12/7) 11:00 退房後玩到 15:00。<span class="hl">推薦動線：早上退房時行李直接寄放在「行館 1F 櫃檯」</span>，兩手空空只帶換洗衣物去酒店棟玩。15:00 在 6 樓洗好澡後，回行館大廳取行李，搭預約好的接駁車去火車站，完全不走回頭路！
         </div>
-
         <div class="info-box">
           <strong>3. 🏊 週一退房後 6F 泳池「清潔暫停時段」防呆：</strong><br>
           6F 戶外溫水泳池與 SPA 池在<span class="hl">每日中午 12:00 - 12:30 是例行水質維護清場時間</span>（暫停 30 分鐘）。<br>
           <span class="hl">💡 避清場行程指南：</span>11:00 退房 ➔ 11:30~12:00 先去玩 1F 電競遊樂室或樂未央 ➔ 12:30 後再去 6 樓包場玩溫泉大泳池與溫泉 SPA 水療池，時間完全不重疊！
         </div>
-
         <div class="info-box">
-          <strong>4. 【神級特權】退房當日玩到 15:00 親子淋浴避堵神招：</strong><br>
+          <strong>4. 【神級特權】退房當日玩到 15:00 親子淋浴避神招：</strong><br>
           若同行有小於 95 公分的幼童（光之湯有身高限制），<span class="hl">退房玩水後直接前往「本館 6 樓寒沐會館更衣室」</span>，無身高限制、空間大且備有脫水機與吹風機，洗好熱水澡神清氣爽去搭車！
         </div>
-
         <div class="info-box">
           <strong>5. 行館裸湯防滑提醒：</strong><br>
           行館 1F 光之湯地面為日式石材，溫泉水潤滑。<span class="hl">長輩或孩童泡湯時務必慢步前行、切勿奔跑</span>，避免滑倒摔傷！
         </div>
       </div>
     </div>
-
   </div>
 
   <div class="back-to-top" id="backToTopBtn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); triggerHaptic();" title="回到頂部">🔝</div>
@@ -1774,29 +1937,27 @@
     <button class="bottom-tab-item btn-dining" onclick="switchTab(event, 'tab-dining')"><span class="icon">🍽️</span><span>全館美食</span></button>
     <button class="bottom-tab-item btn-facilities" onclick="switchTab(event, 'tab-facilities')"><span class="icon">🏊</span><span>核心設施</span></button>
     <button class="bottom-tab-item btn-diy" onclick="switchTab(event, 'tab-diy')"><span class="icon">🎨</span><span>活動DIY</span></button>
+    <button class="bottom-tab-item btn-outdoor" onclick="switchTab(event, 'tab-outdoor')"><span class="icon">🍀</span><span>館外探索</span></button>
     <button class="bottom-tab-item btn-local" onclick="switchTab(event, 'tab-local')"><span class="icon">🗺️</span><span>礁溪周邊</span></button>
     <button class="bottom-tab-item btn-tips" onclick="switchTab(event, 'tab-tips')"><span class="icon">🚗</span><span>交通避雷</span></button>
   </div>
 
   <script>
-    // 📳 iOS 擬真觸覺回饋
+    // iOS 擬真觸覺回饋
     function triggerHaptic(type) {
       if (navigator.vibrate) {
         navigator.vibrate(type === 'strong' ? [15, 30, 15] : 12);
       }
     }
-
     // 🗺️ 喚醒 Google 地圖導航
     function openGoogleMap(query) {
       triggerHaptic();
       window.location.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
     }
-
-    // 🎛️ 周邊景點智慧篩選、排序 ＆ 即時搜尋
+    // 周邊景點智慧篩選、排序 ＆ 即時搜尋
     var currentCategory = 'all';
     var currentSort = 'default';
     var searchQuery = '';
-
     function handleSearchInput() {
       var input = document.getElementById('localSearchInput');
       var clearBtn = document.getElementById('searchClearBtn');
@@ -1808,7 +1969,6 @@
       }
       applyFilterAndSort();
     }
-
     function clearLocalSearch() {
       triggerHaptic();
       var input = document.getElementById('localSearchInput');
@@ -1819,7 +1979,6 @@
       applyFilterAndSort();
       input.focus();
     }
-
     function setCategoryFilter(cat, btn) {
       triggerHaptic();
       currentCategory = cat;
@@ -1830,7 +1989,6 @@
       btn.classList.add('active');
       applyFilterAndSort();
     }
-
     function setSortMode(mode, btn) {
       triggerHaptic();
       currentSort = mode;
@@ -1841,19 +1999,16 @@
       btn.classList.add('active');
       applyFilterAndSort();
     }
-
     function applyFilterAndSort() {
       var container = document.getElementById('localCardsContainer');
       var cards = Array.prototype.slice.call(container.querySelectorAll('.local-card'));
       var emptyNotice = document.getElementById('emptySearchNotice');
       var visibleCount = 0;
-
       cards.forEach(function(card) {
         var cat = card.getAttribute('data-cat') || '';
         var cardText = card.innerText.toLowerCase();
         var matchCat = (currentCategory === 'all' || cat.indexOf(currentCategory) !== -1);
         var matchSearch = (searchQuery === '' || cardText.indexOf(searchQuery) !== -1);
-
         if (matchCat && matchSearch) {
           card.style.display = 'block';
           visibleCount++;
@@ -1861,7 +2016,6 @@
           card.style.display = 'none';
         }
       });
-
       cards.sort(function(a, b) {
         if (currentSort === 'distance') {
           var distA = parseFloat(a.getAttribute('data-dist')) || 99;
@@ -1877,40 +2031,34 @@
           return orderA - orderB;
         }
       });
-
       cards.forEach(function(card) {
         container.appendChild(card);
       });
-
       var countEl = document.getElementById('placesCount');
       if (countEl) {
         countEl.textContent = '顯示 ' + visibleCount + ' 處';
       }
-
-      /* 🔍 5. 搜尋「無結果」空狀態提示 */
+      /* 🔍 搜尋「無結果」空狀態提示 */
       if (emptyNotice) {
         emptyNotice.style.display = (visibleCount === 0) ? 'block' : 'none';
       }
     }
-
-    // 👆 iOS 原生左右滑動切換分頁 (Touch Swipe)
-    var tabOrder = ['tab-info', 'tab-mutop', 'tab-dining', 'tab-facilities', 'tab-diy', 'tab-local', 'tab-tips'];
+    // iOS 原生左右滑動切換分頁 (Touch Swipe)
+    var tabOrder = ['tab-info', 'tab-mutop', 'tab-dining', 'tab-facilities', 'tab-diy', 'tab-outdoor', 'tab-local', 'tab-tips'];
     var touchStartX = 0;
     var touchStartY = 0;
     var touchEndX = 0;
     var touchEndY = 0;
-
     document.addEventListener('touchstart', function(e) {
       if (e.target.closest('#tabNav') || e.target.closest('#categoryPills') || e.target.closest('input')) return;
       var x = e.changedTouches[0].screenX;
       
-      /* 🛡️ 1. 排除 iPhone 邊緣手勢衝突（Edge Swipe Guard） */
+      /* 排除 iPhone 邊緣手勢衝突 */
       if (x < 25 || x > window.innerWidth - 25) return;
       
       touchStartX = x;
       touchStartY = e.changedTouches[0].screenY;
     }, { passive: true });
-
     document.addEventListener('touchend', function(e) {
       if (e.target.closest('#tabNav') || e.target.closest('#categoryPills') || e.target.closest('input')) return;
       if (touchStartX === 0) return;
@@ -1919,7 +2067,6 @@
       handleSwipeGesture();
       touchStartX = 0;
     }, { passive: true });
-
     function handleSwipeGesture() {
       var deltaX = touchEndX - touchStartX;
       var deltaY = touchEndY - touchStartY;
@@ -1929,7 +2076,6 @@
         var currentId = activeTab.id;
         var idx = tabOrder.indexOf(currentId);
         if (idx === -1) return;
-
         if (deltaX < 0 && idx < tabOrder.length - 1) {
           switchTab(null, tabOrder[idx + 1]);
           triggerHaptic();
@@ -1939,15 +2085,13 @@
         }
       }
     }
-
-    // 📱 iPhone 滾動時自動收合鍵盤 ＆ 置頂按鈕智慧浮現
+    // iPhone 滾動時自動收合鍵盤 ＆ 置頂按鈕智慧浮現
     window.addEventListener('scroll', function() {
       var searchInput = document.getElementById('localSearchInput');
       if (document.activeElement === searchInput) {
         searchInput.blur();
       }
-
-      /* 🔝 3. 置頂按鈕智慧淡入淡出 */
+      /* 置頂按鈕智慧淡入淡出 */
       var backBtn = document.getElementById('backToTopBtn');
       if (backBtn) {
         if (window.scrollY > 250) {
@@ -1957,8 +2101,7 @@
         }
       }
     }, { passive: true });
-
-    /* ⌨️ 2. 虛擬鍵盤避讓技術（Visual Viewport Keyboard Fix） */
+    /* 虛擬鍵盤避讓技術 */
     if (window.visualViewport) {
       window.visualViewport.addEventListener('resize', function() {
         var bottomBar = document.getElementById('bottomTabBar');
@@ -1971,7 +2114,6 @@
         }
       });
     }
-
     function handleNavScroll() {
       var nav = document.getElementById("tabNav");
       var container = document.getElementById("navContainer");
@@ -1981,7 +2123,6 @@
         container.classList.remove("scrolled-end");
       }
     }
-
     function switchTab(evt, tabId) {
       triggerHaptic();
       var tabcontents = document.getElementsByClassName("tab-content");
@@ -1990,13 +2131,10 @@
       }
       var targetTab = document.getElementById(tabId);
       if (targetTab) { targetTab.classList.add("active"); }
-
       var topButtons = document.getElementById("tabNav").getElementsByTagName("button");
       for (var i = 0; i < topButtons.length; i++) { topButtons[i].classList.remove("active"); }
-
       var bottomButtons = document.getElementById("bottomTabBar").getElementsByClassName("bottom-tab-item");
       for (var i = 0; i < bottomButtons.length; i++) { bottomButtons[i].classList.remove("active"); }
-
       var suffix = tabId.replace('tab-', '');
       var currentTopBtn = document.querySelector(".tab-btn-" + suffix);
       if (currentTopBtn) {
@@ -2005,17 +2143,14 @@
       }
       var currentBottomBtn = document.querySelector(".btn-" + suffix);
       if (currentBottomBtn) currentBottomBtn.classList.add("active");
-
       if (window.scrollY > 150) { window.scrollTo({ top: 0, behavior: 'smooth' }); }
     }
-
     function toggleTheme() {
       triggerHaptic();
       document.body.classList.toggle('dark-mode');
       var btn = document.querySelector('.theme-toggle-btn');
       btn.textContent = document.body.classList.contains('dark-mode') ? '🌙' : '☀️';
     }
-
     function toggleFontSize() {
       triggerHaptic();
       document.body.classList.toggle('large-font');
@@ -2028,7 +2163,6 @@
         btn.style.color = 'var(--dark)';
       }
     }
-
     function copyText(text, btn) {
       triggerHaptic('strong');
       if (navigator.clipboard && window.isSecureContext) {
@@ -2041,7 +2175,6 @@
         fallbackCopyText(text, btn);
       }
     }
-
     function fallbackCopyText(text, btn) {
       var textArea = document.createElement("textarea");
       textArea.value = text;
@@ -2058,7 +2191,6 @@
       }
       document.body.removeChild(textArea);
     }
-
     function showCopySuccess(btn, text) {
       var originalText = btn.innerHTML;
       btn.innerHTML = "✅ 已複製！";
@@ -2069,13 +2201,11 @@
       alert(alertMsg);
       setTimeout(function() { btn.innerHTML = originalText; }, 1500);
     }
-
     function updateLiveStatus() {
       var now = new Date();
       var hour = now.getHours();
       var min = now.getMinutes();
       var totalMin = hour * 60 + min;
-
       var mutopStatus = document.getElementById("status-mutop");
       if (mutopStatus) {
         if (totalMin >= 13*60 && totalMin < 21*60) {
@@ -2086,7 +2216,6 @@
           mutopStatus.innerHTML = "🔴 設施休館中";
         }
       }
-
       var mutableStatus = document.getElementById("status-mutable");
       if (mutableStatus) {
         if ((totalMin >= 7*60 && totalMin < 11*60) || (totalMin >= 17*60 + 30 && totalMin < 21*60 + 30)) {
@@ -2097,7 +2226,6 @@
           mutableStatus.innerHTML = "🔴 非餐飲時段";
         }
       }
-
       var guangStatus = document.getElementById("status-guangzhitang");
       if (guangStatus) {
         if ((totalMin >= 7*60 && totalMin < 11*60 + 30) || (totalMin >= 14*60 && totalMin < 22*60)) {
@@ -2108,7 +2236,6 @@
           guangStatus.innerHTML = "🔴 設施休館中";
         }
       }
-
       var swimStatus = document.getElementById("status-swim");
       if (swimStatus) {
         if (totalMin < 7*60 || totalMin >= 22*60) {
@@ -2122,7 +2249,6 @@
           swimStatus.innerHTML = "🟢 水池開放中";
         }
       }
-
       var racerStatus = document.getElementById("status-racer");
       if (racerStatus) {
         if ((totalMin >= 8*60 + 30 && totalMin < 10*60 + 30) || (totalMin >= 14*60 + 30 && totalMin < 17*60)) {
@@ -2134,14 +2260,12 @@
         }
       }
     }
-
-    // 📱 iOS 系統外觀深淺色自適應初始化
+    // iOS 系統外觀深淺色自適應初始化
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
       document.body.classList.add('dark-mode');
       var themeBtn = document.querySelector('.theme-toggle-btn');
       if (themeBtn) themeBtn.textContent = '🌙';
     }
-
     setInterval(updateLiveStatus, 1000);
     window.addEventListener('load', function() {
       handleNavScroll();
